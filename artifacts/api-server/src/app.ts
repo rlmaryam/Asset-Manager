@@ -1,23 +1,40 @@
-import express, { type Express } from "express";
+import express, { type Express, Request, Response, NextFunction } from "express";
 import cors from "cors";
-import * as pinoHttp from "pino-http";
-import { Request, Response } from "express";
+import pinoHttp from "pino-http";
 import router from "./routes";
 import { logger } from "./lib/logger";
 
 const app: Express = express();
 
-app.use(
-   (req: Request, res: Response, next) => {
-    req.id = crypto.randomUUID();
-    next();
+/**
+ * Extend Express Request type for req.id
+ */
+declare global {
+  namespace Express {
+    interface Request {
+      id?: string;
+    }
   }
+}
+
+/**
+ * Assign request id middleware
+ */
+app.use((req: Request, res: Response, next: NextFunction) => {
+  req.id = crypto.randomUUID();
+  next();
+});
+
+/**
+ * Logger middleware (pino-http)
+ */
+app.use(
   pinoHttp({
     logger,
     serializers: {
       req(req) {
         return {
-          id: req.id,
+          id: (req as any).id,
           method: req.method,
           url: req.url?.split("?")[0],
         };
@@ -28,8 +45,9 @@ app.use(
         };
       },
     },
-  }),
+  })
 );
+
 app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
