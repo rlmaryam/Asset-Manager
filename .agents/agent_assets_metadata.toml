@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "CEHzAFIkAFJeHHEjUtv-x"
+uri = "file://artifacts/glowup-kit-store/public/images/planner.png"
+type = "image"
+title = "aesthetic planner flat lay"
+
+[[generated]]
+id = "iiMWiUZdq5lF8rwLCYUHx"
+uri = "file://artifacts/glowup-kit-store/public/images/pens.png"
+type = "image"
+title = "fancy pen set"
+
+[[generated]]
+id = "DlAnJrDPPp25OWozNeIxj"
+uri = "file://artifacts/glowup-kit-store/public/images/candle.png"
+type = "image"
+title = "scented candle"
+
+[[generated]]
+id = "-iGCuHo1TVW0BfEOVuvCS"
+uri = "file://artifacts/glowup-kit-store/public/images/mask.png"
+type = "image"
+title = "face mask"
+
+[[generated]]
+id = "_tNN0wif74YrXP7LYRE4A"
+uri = "file://artifacts/glowup-kit-store/public/images/bottle.png"
+type = "image"
+title = "pastel water bottle"
+
+[[generated]]
+id = "xkckL7uAZGUpQOviS88XM"
+uri = "file://artifacts/glowup-kit-store/public/images/mat.png"
+type = "image"
+title = "yoga mat"
+
+[[generated]]
+id = "GBlPAxRABzFI2Bq68-TEj"
+uri = "file://artifacts/glowup-kit-store/public/images/cards.png"
+type = "image"
+title = "affirmation cards"
+
+[[generated]]
+id = "8lu0MReUX7mDsukJFYrcQ"
+uri = "file://artifacts/glowup-kit-store/public/images/journal.png"
+type = "image"
+title = "daily journal"
+
+[[generated]]
+id = "LBsJWlg22_p1vzibmrzDh"
+uri = "file://artifacts/glowup-kit-store/public/images/hero.png"
+type = "image"
+title = "aesthetic lifestyle desk"
+
+[[generated]]
+id = "I89AFEYbgu24WishiDL9v"
+uri = "file://artifacts/glowup-kit-store/public/images/blog1.png"
+type = "image"
+title = "lifestyle morning routine"

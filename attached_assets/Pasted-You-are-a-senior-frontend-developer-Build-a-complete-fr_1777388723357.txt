@@ -1,0 +1,139 @@
+You are a senior frontend developer.
+
+Build a complete frontend-only React e-commerce website called:
+
+“GlowUp Kit Store”
+💡 Concept:
+
+A self-improvement themed e-commerce UI for girls (16–25) selling curated “Glow Up Kits” like Study Kit, Self-Care Kit, Fitness Kit, Confidence Kit.
+
+This is a frontend-only project. NO backend. All data must be mocked using:
+
+JavaScript arrays / JSON files
+React state (useState / Context API)
+localStorage for cart persistence
+⚙️ TECH REQUIREMENTS
+
+Use:
+
+React (latest)
+React Router DOM (for navigation)
+Context API (for cart management)
+Tailwind CSS (for styling)
+Functional components only
+
+NO backend, NO API calls.
+
+📄 PAGES (MUST CREATE 10 PAGES)
+1. Home Page
+Hero section with tagline: “Start Your Glow Up Journey”
+Featured products section
+Category cards
+CTA buttons (Shop Now, Explore Kits)
+2. Shop Page
+Grid layout of all products
+Filters:
+Category (Study, Fitness, Self-care, Confidence)
+Price sorting
+Product cards with image, name, price, Add to Cart button
+3. Product Detail Page
+Large product image
+Product description
+Price
+Add to Cart button
+Related products section
+4. Cart Page
+List of added items
+Increase/decrease quantity
+Remove item button
+Total price calculation
+“Proceed to Checkout” button
+5. Checkout Page (UI only)
+Form fields:
+Name
+Address
+Phone
+Fake “Place Order” button
+Success popup/modal after submission
+6. Login / Signup Page
+Simple form UI
+Email + password fields
+Frontend validation only (no backend auth)
+7. User Dashboard Page
+Fake user profile
+Order history (mock data)
+Wishlist section (optional)
+8. Blog Page
+Cards layout
+Sample articles:
+“How to stay disciplined”
+“Glow up routine for students”
+“How to build confidence”
+9. About Page
+Brand story
+Mission: helping students improve lifestyle
+Minimal modern design
+10. Contact Page
+Contact form UI
+Email, message fields
+Social media links section
+FAQ section
+🧠 CORE FEATURES
+Cart System
+Must use Context API
+Store cart in localStorage
+Persistent across refresh
+Product Data
+
+Create a mock file like:
+products.js
+
+Include at least 8–12 products with:
+
+id
+name
+price
+category
+image URL
+description
+🎨 DESIGN REQUIREMENTS
+Modern, aesthetic UI
+Soft colors (pastel theme)
+Mobile responsive
+Smooth hover animations
+Clean spacing
+Card-based layout
+📁 PROJECT STRUCTURE (IMPORTANT)
+
+Organize properly:
+
+/src
+/components
+/pages
+/context
+/data
+/assets
+App.jsx
+main.jsx
+
+🔥 EXTRA FEATURE (IMPORTANT - ADD THIS)
+
+“Build Your Own Glow Kit”
+
+User selects items from categories
+System generates custom kit summary
+Add to cart as bundle
+📌 OUTPUT EXPECTATION
+
+Return:
+
+Full folder structure
+All React components code
+Routing setup
+Context API cart logic
+Sample product data
+Tailwind styling included
+
+Make it clean, scalable, and portfolio-ready.
+
+If something is unclear, make smart assumptions and proceed like a professional developer.
