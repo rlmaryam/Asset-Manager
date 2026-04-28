@@ -1,12 +1,12 @@
 import express, { type Express, Request, Response, NextFunction } from "express";
 import cors from "cors";
-import * as pinoHttp from "pino-http";
+import pinoHttp from "pino-http";
 import router from "./routes";
 import { logger } from "./lib/logger";
 
 const app: Express = express();
 
-/* Extend Express Request type */
+/* Extend Request type */
 declare global {
   namespace Express {
     interface Request {
@@ -21,8 +21,8 @@ app.use((req: Request, res: Response, next: NextFunction) => {
   next();
 });
 
-/* FIXED pino-http (Vercel safe) */
-const httpLogger = pinoHttp.default({
+/* ✅ FIX: pino-http Vercel-safe workaround */
+const httpLogger = (pinoHttp as any)({
   logger,
   serializers: {
     req(req: any) {
